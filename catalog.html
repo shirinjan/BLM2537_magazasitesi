@@ -21,7 +21,7 @@
             <a href="login.html">Login</a>
         </nav>
         <div class="search-container">
-            <input type="text" placeholder="Search">
+            <input type="text" placeholder="Search" id="search">
         </div>
     </header>
 
@@ -29,11 +29,7 @@
 
     <aside class="side-menu" id="side-menu">
         <button id="close-button" class="close-button" aria-label="Close menu">✕</button>
-        <ul class="menu-top">
-            <li><a href="catalog.html?category=new" class="newin">New in</a></li>
-            <li><a href="catalog.html?category=sale" class="sale">Sale</a></li>
-        </ul>
-
+        
         <h3>Collection</h3>
         <ul class="menu-list">
             <li><a href="catalog.html?category=jacketscoats">Jackets/Coats</a></li>
@@ -55,6 +51,12 @@
                 <option value="top">Top</option>
                 <option value="dresses">Dresses</option>
                 <option value="shoes">Shoes</option>
+            </select>
+
+            <select id="sort">
+                <option value="default">Sort by</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
             </select>
 
             <div class="product-grid" id="product-grid"></div>

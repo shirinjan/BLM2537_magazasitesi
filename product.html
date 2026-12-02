@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Catalog</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo-menu">
+            <button id="menu-button" class="menu-button" aria-label="Open menu">
+                <img src="/img/menu_3lines.png" width="30">
+            </button>
+            <img src="/img/main_logo.png" width="150">
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="cart.html">Cart</a>
+            <a href="login.html">Login</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" placeholder="Search" id="search">
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="side-menu" id="side-menu">
+        <button id="close-button" class="close-button" aria-label="Close menu">✕</button>
+        
+        <h3>Collection</h3>
+        <ul class="menu-list">
+            <li><a href="catalog.html?category=jacketscoats">Jackets/Coats</a></li>
+            <li><a href="catalog.html?category=bottom">Bottom</a></li>
+            <li><a href="catalog.html?category=top">Top</a></li>
+            <li><a href="catalog.html?category=dresses">Dresses</a></li>
+            <li><a href="catalog.html?category=shoes">Shoes</a></li>
+        </ul>
+    </aside>
+ 
+    <main>
+        <a href="catalog.html" class="back-link">← Back to catalog</a>
+        <section class="product-detail" id="product-detail"></section>
+    </main>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+    <script src="product.js"></script>
+
+</body>
